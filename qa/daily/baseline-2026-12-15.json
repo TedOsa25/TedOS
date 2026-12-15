@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-15",
+  "target": "https://heycarbo.com (prod), Supabase odwbhglzsmmtkrriggkv",
+  "method": "black-box (HeyCarbo source repo not accessible from this session); isolated demo tenant via demo-session edge function",
+  "healthScore": 58,
+  "productionReady": false,
+  "perf_ms": {
+    "landing_fcp_cold": 1068, "landing_fcp_mobile": 584, "login_fcp": 132,
+    "app_route_median_nav": 3200, "dashboard_first_load": 18031, "dashboard_warm": 3339,
+    "reports_new_load": 16862, "csv_import_to_dashboard": 4350, "pdf_export_28p": 6900,
+    "rest_api_typical": "200-550", "edge_fn_typical": "100-900"
+  },
+  "rls": {"tables_probed_anon": 98, "rows_leaked": 0, "public_rows": "supplier_questionnaires: 2 global templates (organization_id null)"},
+  "openBugs": ["P0-factor-matching", "P1-dashboard-vs-report-total", "P1-project-empty-date", "P1-import-location-race", "P2-duplicate-import", "P2-schema-drift-entities-code", "P2-schema-drift-documents-file_name", "P2-integration-connect-404", "P2-ecovadis-scope-0", "P2-kpi-contradiction", "P2-vsme-progress-0pct", "P3-supplier-delete-no-confirm", "P3-duplicate-input-ids-pcf", "P3-soft-404", "P3-report-cover-company-name", "P3-demo-session-unbounded-users"]
+}
