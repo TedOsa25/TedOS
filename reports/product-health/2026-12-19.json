@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-19",
+  "target": "https://heycarbo.com",
+  "supabaseProject": "odwbhglzsmmtkrriggkv",
+  "scope": "anonymous / unauthenticated only (no test credentials, app repo not attached)",
+  "healthScore": 70,
+  "healthScoreCoverageNote": "score covers only what could be tested; ~60% of the checklist was blocked",
+  "productionReady": "unverified",
+  "perf": {
+    "home_desktop_networkidle_ms": 1880, "home_desktop_dcl_ms": 892,
+    "home_mobile_networkidle_ms": 1159, "home_mobile_dcl_ms": 175,
+    "login_networkidle_ms": 679, "pricing_networkidle_ms": 945,
+    "solutions_networkidle_ms": 3855,
+    "ttfb_home_s": [0.232, 0.379, 0.089],
+    "supabase_rest_s": [0.710, 0.260, 0.235],
+    "auth_health_s": 0.919,
+    "js_heap_mb": 10,
+    "entry_js_gzip_kb": {"index": 62, "vendor-react": 74, "i18n": 96, "vendor-supabase": 45, "vendor-motion": 43},
+    "largest_lazy_chunks_raw_kb": {"vendor-pdf": 1570, "registry": 550, "vendor-charts": 437}
+  },
+  "security": {
+    "anon_tables_probed": 98, "anon_tables_with_rows": ["supplier_questionnaires (2 global seed templates, organization_id NULL — intended)"],
+    "anon_storage_buckets_listable": 0,
+    "headers": "HSTS preload, CSP, XFO DENY, nosniff, referrer-policy, permissions-policy: all present",
+    "auth_settings": "email only, signup enabled, mailer_autoconfirm=false"
+  },
+  "consoleErrors": 0,
+  "brokenLinks": 0,
+  "findings": ["P3 soft-404 returns HTTP 200", "P3 /reset-password without session redirects to /login silently", "P3 i18n chunk 96KB gz loaded eagerly", "P3 supplier_questionnaires seed row with organization_id NULL and is_template=false"]
+}
